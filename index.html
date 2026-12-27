@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>trvanlin</title>
+<meta name="description" content="Things I've built: the Trip Tamer iPhone app, Spacenerd fan timelines, a Pokémon card tracker and The Callboard.">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#eef2fa,#060a14);--card:light-dark(#ffffff,#0d1526);--line:light-dark(#d5dcea,#1b2840);
+ --ink:light-dark(#0b1222,#e3e9f5);--soft:light-dark(#4a566d,#8d9ab3);--blue:light-dark(#1557d6,#5aa8ff);--glow:light-dark(#c9dcff,#1d3d78)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+header{max-width:1100px;margin:0 auto;padding:40px 20px 8px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0 0 10px;letter-spacing:-.01em}
+header p{color:var(--soft);font-size:17px;margin:0;max-width:34ch}
+svg.orbit{width:100%;height:auto;max-height:320px}
+.orbit circle.ring{fill:none;stroke:var(--line);stroke-width:1.2}
+.orbit .sun{fill:var(--blue)}.orbit .halo{fill:var(--glow);opacity:.55}
+.orbit text{fill:var(--soft);font-size:12px}
+.orbit a circle{fill:var(--blue);transition:r .2s}.orbit a:hover circle,.orbit a:focus circle{r:11}
+main{max-width:1100px;margin:0 auto;padding:16px 20px 48px}
+h2{font-size:15px;color:var(--soft);font-weight:600;margin:32px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.card>a{font-size:19px;font-weight:650;text-decoration:none;color:var(--ink)}
+.card>a:hover,.card>a:focus{color:var(--blue);text-decoration:underline}
+.card p{margin:0;color:var(--soft);font-size:15px}
+.card .more{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;margin-top:4px}
+.card .more a{padding:6px 0}
+a:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+footer{max-width:1100px;margin:0 auto;padding:0 20px 40px;color:var(--soft);font-size:14px}
+@media(max-width:700px){header{grid-template-columns:minmax(0,1fr);padding-top:28px}svg.orbit{max-height:220px}}
+@media(prefers-reduced-motion:reduce){.orbit a circle{transition:none}}
+</style>
+</head>
+<body>
+<header>
+ <div>
+  <h1>trvanlin</h1>
+  <p>Things I've built: an iPhone app, a few fan reference pages, a card tracker and a college search board.</p>
+ </div>
+ <svg class="orbit" viewBox="0 0 360 300" role="img" aria-label="Orbit drawing: each planet links to a project">
+  <circle class="halo" cx="180" cy="150" r="34"/><circle class="sun" cx="180" cy="150" r="16"/>
+  <circle class="ring" cx="180" cy="150" r="62"/><circle class="ring" cx="180" cy="150" r="100"/><circle class="ring" cx="180" cy="150" r="138"/>
+  <a href="https://triptamer.app/"><circle cx="232" cy="117" r="8"/><text x="244" y="113">Trip Tamer</text></a>
+  <a href="https://trvanlin.github.io/spacenerd/"><circle cx="95" cy="200" r="8"/><text x="22" y="226">Spacenerd</text></a>
+  <a href="https://trvanlin.github.io/pokemon/"><circle cx="109" cy="79" r="8"/><text x="50" y="64">Pokémon</text></a>
+  <a href="https://trvanlin.github.io/college/"><circle cx="300" cy="219" r="8"/><text x="250" y="250">The Callboard</text></a>
+ </svg>
+</header>
+
+<main>
+ <h2>App</h2>
+ <div class="grid">
+  <div class="card">
+   <a href="https://triptamer.app/">Trip Tamer</a>
+   <p>My iPhone app. Flights, hotels, rental cars and plans in one day-by-day timeline, with no account and no ads.</p>
+   <div class="more">
+    <a href="https://apps.apple.com/app/id6835331413">App Store</a>
+    <a href="https://triptamer.app/support/">Support</a>
+    <a href="https://triptamer.app/privacy/">Privacy</a>
+    <a href="https://triptamer.app/terms/">Terms</a>
+   </div>
+  </div>
+ </div>
+
+ <h2>Spacenerd</h2>
+ <div class="grid">
+  <div class="card">
+   <a href="https://trvanlin.github.io/spacenerd/">Spacenerd hub</a>
+   <p>Fan reference hub for Star Trek, Star Wars and whatever comes next.</p>
+  </div>
+  <div class="card">
+   <a href="https://trvanlin.github.io/spacenerd/Star%20Trek/trek-timeline.html">Star Trek unified timeline</a>
+   <p>All 28 screen productions across the Prime, Kelvin and Mirror timelines, sortable and filterable.</p>
+   <div class="more"><a href="https://trvanlin.github.io/spacenerd/Star%20Trek/TOS%20Episode%20Tracker.html">TOS episode tracker</a></div>
+  </div>
+  <div class="card">
+   <a href="https://trvanlin.github.io/spacenerd/Star%20Wars/star-wars-timeline.html">Star Wars canon timeline</a>
+   <p>Films and series of the Disney canon in in-universe order, High Republic to New Republic.</p>
+  </div>
+  <div class="card">
+   <a href="https://trvanlin.github.io/spacenerd/Back%20to%20the%20Future/bttf-timeline.html">Back to the Future timeline</a>
+   <p>The trilogy's dates and time jumps in one place.</p>
+  </div>
+ </div>
+
+ <h2>Pokémon</h2>
+ <div class="grid">
+  <div class="card">
+   <a href="https://trvanlin.github.io/pokemon/">Pokémon Base Set tracker</a>
+   <p>Own and need list for all 102 cards, 1996 Japanese and 1999 English printings.</p>
+  </div>
+ </div>
+
+ <h2>College search</h2>
+ <div class="grid">
+  <div class="card">
+   <a href="https://trvanlin.github.io/college/">The Callboard</a>
+   <p>BFA Musical Theatre programs compared on cost, merit aid, cut risk and admission paths for the 2026–27 audition season.</p>
+  </div>
+ </div>
+
+ <!-- Personal pages, left off because this page is public. To show them, delete this line and the closing comment line below.
+ <h2>Just for me</h2>
+ <div class="grid">
+  <div class="card"><a href="https://trvanlin.github.io/itinerary/">Trip tracker</a><p>My own trips, past and upcoming.</p></div>
+  <div class="card"><a href="https://trvanlin.github.io/cozi/">Holiday schedule</a><p>Who has each holiday, odd and even years.</p></div>
+ </div>
+ -->
+</main>
+
+<footer>Code for all of these lives at <a href="https://github.com/trvanlin">github.com/trvanlin</a>.</footer>
+</body>
+</html>
