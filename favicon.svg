@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><rect width="512" height="512" rx="112" fill="#0b1630"/><circle cx="120" cy="110" r="7" fill="#c9dcff"/><circle cx="420" cy="380" r="6" fill="#c9dcff"/><circle cx="80" cy="250" r="5" fill="#c9dcff"/><circle cx="250" cy="70" r="5" fill="#c9dcff"/>
+<ellipse cx="200" cy="330" rx="168" ry="40" transform="rotate(-18 200 330)" fill="none" stroke="#8fb0e6" stroke-width="16"/>
 <circle cx="200" cy="330" r="112" fill="#5aa8ff"/><path d="M118 300 Q200 270 300 320" stroke="#1557d6" stroke-width="16" fill="none" stroke-linecap="round" opacity=".55"/>
-<ellipse cx="200" cy="330" rx="168" ry="40" transform="rotate(-18 200 330)" fill="none" stroke="#c9dcff" stroke-width="16"/>
-<path d="M88 388 A112 112 0 0 0 312 300" fill="none"/><g transform="translate(350 168) rotate(42) scale(1.15)">
+<path d="M32 330 A168 40 0 0 0 368 330" transform="rotate(-18 200 330)" fill="none" stroke="#c9dcff" stroke-width="16"/><g transform="translate(350 168) rotate(42) scale(1.15)">
 <path d="M-18 42 Q0 112 18 42Z" fill="#ffb020"/>
 <path d="M-30 12 L-56 54 L-28 44Z M30 12 L56 54 L28 44Z" fill="#ff6b4a"/>
 <path d="M0 -92 C32 -62 36 -12 30 44 L-30 44 C-36 -12 -32 -62 0 -92Z" fill="#eef2fa"/>
